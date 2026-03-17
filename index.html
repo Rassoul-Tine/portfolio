@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Seydina Mohammed Tine - Ingénieur Logiciel Full Stack & Développeur IA. Projets, compétences et contact."
+    />
+    <title>Portfolio | Seydina Mohammed Tine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="container nav">
+        <a class="logo" href="#home">seydina.dev</a>
+        <div class="nav-links">
+          <a href="#about">À propos</a>
+          <a href="#experience">Expérience</a>
+          <a href="#projects">Projets</a>
+          <a href="#education">Formation</a>
+          <a href="#skills">Compétences</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button id="themeToggle" class="theme-toggle" aria-label="Changer le theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <p class="eyebrow">Ingénieur Logiciel Full Stack · IA & Mobile</p>
+        <h1>
+          Je construis des solutions IA, mobile et web de bout en bout.
+        </h1>
+        <p class="hero-text">
+          Bonjour, je suis <strong>Seydina Mohammed Tine</strong>. Diplômé d'une Maîtrise en
+          Génie Logiciel (UQAM), je suis spécialisé en développement Full Stack, automatisation
+          intelligente et prototypage rapide d'applications IA.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">Voir mon expérience</a>
+          <a class="btn btn-secondary" href="#contact">Me contacter</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h2>À propos</h2>
+        <p>
+          Ingénieur logiciel diplômé d'une Maîtrise en Génie Logiciel de l'UQAM, avec une
+          expertise confirmée en développement Full Stack, mobile et IA. Je transforme des idées
+          en MVPs fonctionnels en 2 à 4 semaines, avec un fort accent sur l'architecture
+          logicielle, la performance et les méthodologies Agile. Basé à Québec, QC.
+        </p>
+      </section>
+
+      <section id="experience" class="section container">
+        <h2>Expérience professionnelle</h2>
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Fév. 2025 — Juin 2025</span>
+              <span class="timeline-location">Montréal, QC</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Développeur Full Stack</h3>
+              <p class="timeline-company">Laboratoire INTECOG — CRIUGM</p>
+              <ul>
+                <li>Application web de soutien à domicile pour aînés avec chatbot IA et assistance vidéo (Next.js, Spring Boot)</li>
+                <li>Tableau de bord administrateur pour suivi utilisateurs, gestion de rendez-vous et statistiques en temps réel</li>
+                <li>Sécurisation avec JWT / Spring Security et pipeline CI/CD (Docker, Jenkins)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Janv. 2025 — Mars 2025</span>
+              <span class="timeline-location">Québec, QC</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Développeur IA & Automatisation</h3>
+              <p class="timeline-company">Solution Numeria</p>
+              <ul>
+                <li>Prototypage rapide de projets AI-first : transformation d'idées en MVPs fonctionnels en 2–4 semaines</li>
+                <li>Automatisation de processus métiers (finance, inbox, reporting) avec N8N et APIs intelligentes</li>
+                <li>Création de micro-applications IA (recommandation, agents, workflows) avec Manus.AI et GPT</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Août 2022 — Déc. 2022</span>
+              <span class="timeline-location">Dakar, Sénégal</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Développeur Java Junior</h3>
+              <p class="timeline-company">Laboratoire ESP Dakar</p>
+              <ul>
+                <li>Application web de covoiturage avec J2EE : réservation de places, gestion des trajets, communication utilisateurs</li>
+                <li>Gestion des données avec Oracle et perfectionnement des compétences J2EE</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <h2>Projets</h2>
+        <div class="grid">
+
+          <article class="card">
+            <div class="card-header">
+              <h3>SMT Consulting</h3>
+              <span class="card-tag">Déployé</span>
+            </div>
+            <p>
+              Site vitrine pour une agence spécialisée dans l'accompagnement aux permis d'études au Canada.
+              100+ dossiers traités, 98% de taux de réussite pour les permis d'étude.
+            </p>
+            <div class="card-tech">
+              <span>WordPress</span>
+              <span>CSS</span>
+              <span>SEO</span>
+            </div>
+            <a href="https://smtconsulting.info" target="_blank" rel="noopener noreferrer">Voir le site →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>App Soutien à Domicile</h3>
+              <span class="card-tag">CRIUGM</span>
+            </div>
+            <p>
+              Application web pour aînés avec chatbot IA, assistance vidéo, tableau de bord administrateur
+              et statistiques en temps réel.
+            </p>
+            <div class="card-tech">
+              <span>Next.js</span>
+              <span>Spring Boot</span>
+              <span>JWT</span>
+              <span>Docker</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Automatisation IA</h3>
+              <span class="card-tag">Solution Numeria</span>
+            </div>
+            <p>
+              Micro-applications IA de recommandation, agents workflows et automatisation de processus
+              métiers (finance, inbox, reporting).
+            </p>
+            <div class="card-tech">
+              <span>GPT APIs</span>
+              <span>N8N</span>
+              <span>Manus.AI</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Application Météo</h3>
+              <span class="card-tag">Mobile</span>
+            </div>
+            <p>
+              Application mobile qui affiche la température et les conditions météo d'une ville
+              en temps réel.
+            </p>
+            <div class="card-tech">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>API REST</span>
+            </div>
+            <a href="https://github.com/Rassoul-Tine/Application-Meteo" target="_blank" rel="noopener noreferrer">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Airline Booking (AWS)</h3>
+              <span class="card-tag">Cloud</span>
+            </div>
+            <p>
+              Application de réservation de vols avec recherche, paiement, points de fidélité,
+              GraphQL et pipeline CI/CD serverless sur AWS.
+            </p>
+            <div class="card-tech">
+              <span>Vue.js</span>
+              <span>AWS</span>
+              <span>GraphQL</span>
+              <span>Serverless</span>
+            </div>
+            <a href="https://github.com/Rassoul-Tine/aws-serverless-airline-booking" target="_blank" rel="noopener noreferrer">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Al Kawtar Immo</h3>
+              <span class="card-tag">Site vitrine</span>
+            </div>
+            <p>
+              Site vitrine immobilier pour présenter les biens et services d'une investisseuse.
+              Interface claire et moderne pour attirer et informer les clients potentiels.
+            </p>
+            <div class="card-tech">
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
+              <span>Responsive</span>
+            </div>
+            <a href="https://github.com/Rassoul-Tine/Al-Kawtar-Immo" target="_blank" rel="noopener noreferrer">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>SendPacket</h3>
+              <span class="card-tag">Mobile + Dashboard</span>
+            </div>
+            <p>
+              Plateforme de GP (groupage de colis) reliant transporteurs et clients.
+              MVP mobile en Flutter/Dart + tableau de bord administrateur pour le contrôle
+              complet de l'application.
+            </p>
+            <div class="card-tech">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>TypeScript</span>
+            </div>
+            <a href="https://github.com/sendpacket" target="_blank" rel="noopener noreferrer">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Easytud</h3>
+              <span class="card-tag">Site web</span>
+            </div>
+            <p>
+              Plateforme d'aide complète pour étudiants internationaux en France : logement,
+              compte bancaire, inscriptions universitaires, job étudiant, permis de conduire
+              et démarches administratives.
+            </p>
+            <div class="card-tech">
+              <span>WordPress</span>
+              <span>PHP</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://github.com/Rassoul-Tine/Easytud" target="_blank" rel="noopener noreferrer">Voir sur GitHub →</a>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="education" class="section container">
+        <h2>Formation</h2>
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — 2025</span>
+              <span class="timeline-location">Montréal, QC</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Maîtrise en Génie Logiciel</h3>
+              <p class="timeline-company">Université du Québec à Montréal — UQAM</p>
+              <p class="timeline-desc">Spécialisation en architecture logicielle, IA et développement Full Stack. Projets en milieu de recherche appliquée.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <h2>Compétences techniques</h2>
+        <div class="skills-grid">
+          <div class="skills-group">
+            <h4>Langages</h4>
+            <ul class="skills-list">
+              <li>Java</li>
+              <li>JavaScript / TypeScript</li>
+              <li>Python</li>
+              <li>Dart</li>
+              <li>PHP</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h4>Frameworks</h4>
+            <ul class="skills-list">
+              <li>Next.js</li>
+              <li>React</li>
+              <li>Vue.js</li>
+              <li>Angular</li>
+              <li>Spring Boot</li>
+              <li>Flutter</li>
+              <li>Hibernate</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h4>IA & Automatisation</h4>
+            <ul class="skills-list">
+              <li>GPT APIs</li>
+              <li>N8N</li>
+              <li>Manus.AI</li>
+              <li>Agents intelligents</li>
+              <li>Chatbots IA</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h4>Bases de données</h4>
+            <ul class="skills-list">
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>Firebase</li>
+              <li>Oracle</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h4>DevOps & Outils</h4>
+            <ul class="skills-list">
+              <li>Git</li>
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>Azure</li>
+              <li>CI/CD</li>
+              <li>Agile / Scrum</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2>Contact</h2>
+        <p>
+          Email :
+          <a href="mailto:tseydinamohammed@gmail.com">tseydinamohammed@gmail.com</a>
+        </p>
+        <p>Téléphone : <a href="tel:+14387733712">(438) 773-3712</a></p>
+        <p>Québec, QC — Canada</p>
+        <div class="contact-links">
+          <a
+            class="btn btn-secondary"
+            href="https://www.linkedin.com/in/seydina-mohammed-tine/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Profil LinkedIn de Seydina Mohammed Tine"
+          >LinkedIn</a>
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/Rassoul-Tine"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Profil GitHub de Seydina Mohammed Tine"
+          >GitHub</a>
+          <a
+            class="btn btn-secondary"
+            href="mailto:tseydinamohammed@gmail.com"
+            aria-label="Envoyer un email"
+          >M'écrire</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Seydina Mohammed Tine. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
